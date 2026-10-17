@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-10-18T03:38:27.436871+08:00",
+  "generated_at": "2026-10-18T06:33:15.532554+08:00",
   "source": {
     "repository": "temp-fox/TR-plus",
-    "run_id": "39063282120",
-    "run_number": "1303",
+    "run_id": "39075498503",
+    "run_number": "1304",
     "workflow": "Get Hot News",
     "ref": "main"
   },
   "date": "2026-10-18",
-  "crawl_time": "03-38",
+  "crawl_time": "06-33",
   "counts": {
-    "news": 23,
-    "latest_news": 23,
+    "news": 28,
+    "latest_news": 28,
     "rss": 0,
     "latest_rss": 0,
-    "total": 23,
-    "latest_total": 23,
+    "total": 28,
+    "latest_total": 28,
     "raw_news": 255,
     "raw_latest_news": 255,
     "raw_rss": 20,
@@ -31,9 +31,18 @@
     },
     "就业民生": {
       "news": [
-        "news:48",
+        "news:43",
         "news:149",
-        "news:191"
+        "news:193",
+        "news:251"
+      ],
+      "rss": []
+    },
+    "人口家庭": {
+      "news": [
+        "news:106",
+        "news:24",
+        "news:198"
       ],
       "rss": []
     },
@@ -52,7 +61,7 @@
     },
     "安全灾害": {
       "news": [
-        "news:215",
+        "news:212",
         "news:87",
         "news:156"
       ],
@@ -62,22 +71,22 @@
       "news": [
         "news:74",
         "news:162",
-        "news:10"
+        "news:8"
       ],
       "rss": []
     },
     "养老生活": {
       "news": [
         "news:86",
-        "news:8"
+        "news:7"
       ],
       "rss": []
     },
     "教育民生": {
       "news": [
         "news:147",
-        "news:238",
-        "news:253"
+        "news:243",
+        "news:247"
       ],
       "rss": []
     },
@@ -87,7 +96,13 @@
       ],
       "rss": []
     },
-    "人口家庭": {
+    "常见疾病": {
+      "news": [
+        "news:200"
+      ],
+      "rss": []
+    },
+    "营养饮食": {
       "news": [
         "news:202"
       ],
@@ -96,22 +111,22 @@
     "社会保障": {
       "news": [
         "news:239",
-        "news:252"
+        "news:245"
       ],
       "rss": []
     },
     "医疗健康": {
       "news": [
-        "news:248"
+        "news:249"
       ],
       "rss": []
     }
   },
   "news": {
     "date": "2026-10-18",
-    "latest_crawl_time": "03-38",
-    "count": 23,
-    "latest_count": 23,
+    "latest_crawl_time": "06-33",
+    "count": 28,
+    "latest_count": 28,
     "items": [
       {
         "id": 42,
@@ -121,18 +136,18 @@
         "rank": 12,
         "url": "https://www.baidu.com/s?wd=%E5%90%91%E5%A4%AA%EF%BC%9A%E6%9D%8E%E8%BF%9E%E6%9D%B0%E5%A5%B3%E5%84%BF%E6%82%A3%E6%8A%91%E9%83%81%E7%97%87%E9%81%AD%E9%AB%98%E6%A0%A1%E6%8B%92%E6%94%B6",
         "mobile_url": "",
-        "first_crawl_time": "03-38",
-        "last_crawl_time": "03-38",
+        "first_crawl_time": "06-33",
+        "last_crawl_time": "06-33",
         "crawl_count": 1,
-        "created_at": "2026-10-18 03:38:23",
-        "updated_at": "2026-10-18 03:38:23",
+        "created_at": "2026-10-18 06:33:12",
+        "updated_at": "2026-10-18 06:33:12",
         "ranks": [
           12
         ],
         "rank_timeline": [
           {
             "rank": 12,
-            "crawl_time": "03-38"
+            "crawl_time": "06-33"
           }
         ],
         "is_latest": true,
@@ -140,30 +155,56 @@
         "item_id": "news:42"
       },
       {
-        "id": 48,
+        "id": 43,
         "title": "13岁中国女孩在韩出道 父母却在欠薪",
         "platform_id": "baidu",
         "platform_name": "百度热搜",
-        "rank": 18,
+        "rank": 13,
         "url": "https://www.baidu.com/s?wd=13%E5%B2%81%E4%B8%AD%E5%9B%BD%E5%A5%B3%E5%AD%A9%E5%9C%A8%E9%9F%A9%E5%87%BA%E9%81%93+%E7%88%B6%E6%AF%8D%E5%8D%B4%E5%9C%A8%E6%AC%A0%E8%96%AA",
         "mobile_url": "",
-        "first_crawl_time": "03-38",
-        "last_crawl_time": "03-38",
+        "first_crawl_time": "06-33",
+        "last_crawl_time": "06-33",
         "crawl_count": 1,
-        "created_at": "2026-10-18 03:38:23",
-        "updated_at": "2026-10-18 03:38:23",
+        "created_at": "2026-10-18 06:33:12",
+        "updated_at": "2026-10-18 06:33:12",
         "ranks": [
-          18
+          13
         ],
         "rank_timeline": [
           {
-            "rank": 18,
-            "crawl_time": "03-38"
+            "rank": 13,
+            "crawl_time": "06-33"
           }
         ],
         "is_latest": true,
         "matched_category": "就业民生",
-        "item_id": "news:48"
+        "item_id": "news:43"
+      },
+      {
+        "id": 106,
+        "title": "全嘻嘻老公如何靠婚姻拿大结果",
+        "platform_id": "bilibili-hot-search",
+        "platform_name": "bilibili 热搜",
+        "rank": 16,
+        "url": "https://search.bilibili.com/all?keyword=%E5%85%A8%E5%98%BB%E5%98%BB%E8%80%81%E5%85%AC%E5%A6%82%E4%BD%95%E9%9D%A0%E5%A9%9A%E5%A7%BB%E6%8B%BF%E5%A4%A7%E7%BB%93%E6%9E%9C",
+        "mobile_url": "",
+        "first_crawl_time": "06-33",
+        "last_crawl_time": "06-33",
+        "crawl_count": 1,
+        "created_at": "2026-10-18 06:33:12",
+        "updated_at": "2026-10-18 06:33:12",
+        "ranks": [
+          16
+        ],
+        "rank_timeline": [
+          {
+            "rank": 16,
+            "crawl_time": "06-33"
+          }
+        ],
+        "is_latest": true,
+        "matched_category": "人口家庭",
+        "item_id": "news:106"
       },
       {
         "id": 121,
@@ -173,18 +214,18 @@
         "rank": 1,
         "url": "https://www.cls.cn/detail/2507382",
         "mobile_url": "",
-        "first_crawl_time": "03-38",
-        "last_crawl_time": "03-38",
+        "first_crawl_time": "06-33",
+        "last_crawl_time": "06-33",
         "crawl_count": 1,
-        "created_at": "2026-10-18 03:38:23",
-        "updated_at": "2026-10-18 03:38:23",
+        "created_at": "2026-10-18 06:33:12",
+        "updated_at": "2026-10-18 06:33:12",
         "ranks": [
           1
         ],
         "rank_timeline": [
           {
             "rank": 1,
-            "crawl_time": "03-38"
+            "crawl_time": "06-33"
           }
         ],
         "is_latest": true,
@@ -199,18 +240,18 @@
         "rank": 3,
         "url": "https://www.douyin.com/hot/2700426",
         "mobile_url": "",
-        "first_crawl_time": "03-38",
-        "last_crawl_time": "03-38",
+        "first_crawl_time": "06-33",
+        "last_crawl_time": "06-33",
         "crawl_count": 1,
-        "created_at": "2026-10-18 03:38:23",
-        "updated_at": "2026-10-18 03:38:23",
+        "created_at": "2026-10-18 06:33:12",
+        "updated_at": "2026-10-18 06:33:12",
         "ranks": [
           3
         ],
         "rank_timeline": [
           {
             "rank": 3,
-            "crawl_time": "03-38"
+            "crawl_time": "06-33"
           }
         ],
         "is_latest": true,
@@ -218,30 +259,30 @@
         "item_id": "news:208"
       },
       {
-        "id": 215,
+        "id": 212,
         "title": "台风蔷琵路径还有很大变数",
         "platform_id": "douyin",
         "platform_name": "抖音",
-        "rank": 10,
+        "rank": 7,
         "url": "https://www.douyin.com/hot/2700435",
         "mobile_url": "",
-        "first_crawl_time": "03-38",
-        "last_crawl_time": "03-38",
+        "first_crawl_time": "06-33",
+        "last_crawl_time": "06-33",
         "crawl_count": 1,
-        "created_at": "2026-10-18 03:38:23",
-        "updated_at": "2026-10-18 03:38:23",
+        "created_at": "2026-10-18 06:33:12",
+        "updated_at": "2026-10-18 06:33:12",
         "ranks": [
-          10
+          7
         ],
         "rank_timeline": [
           {
-            "rank": 10,
-            "crawl_time": "03-38"
+            "rank": 7,
+            "crawl_time": "06-33"
           }
         ],
         "is_latest": true,
         "matched_category": "安全灾害",
-        "item_id": "news:215"
+        "item_id": "news:212"
       },
       {
         "id": 74,
@@ -251,18 +292,18 @@
         "rank": 4,
         "url": "https://www.thepaper.cn/newsDetail_forward_34270134",
         "mobile_url": "https://m.thepaper.cn/newsDetail_forward_34270134",
-        "first_crawl_time": "03-38",
-        "last_crawl_time": "03-38",
+        "first_crawl_time": "06-33",
+        "last_crawl_time": "06-33",
         "crawl_count": 1,
-        "created_at": "2026-10-18 03:38:23",
-        "updated_at": "2026-10-18 03:38:23",
+        "created_at": "2026-10-18 06:33:12",
+        "updated_at": "2026-10-18 06:33:12",
         "ranks": [
           4
         ],
         "rank_timeline": [
           {
             "rank": 4,
-            "crawl_time": "03-38"
+            "crawl_time": "06-33"
           }
         ],
         "is_latest": true,
@@ -277,18 +318,18 @@
         "rank": 16,
         "url": "https://www.thepaper.cn/newsDetail_forward_34269748",
         "mobile_url": "https://m.thepaper.cn/newsDetail_forward_34269748",
-        "first_crawl_time": "03-38",
-        "last_crawl_time": "03-38",
+        "first_crawl_time": "06-33",
+        "last_crawl_time": "06-33",
         "crawl_count": 1,
-        "created_at": "2026-10-18 03:38:23",
-        "updated_at": "2026-10-18 03:38:23",
+        "created_at": "2026-10-18 06:33:12",
+        "updated_at": "2026-10-18 06:33:12",
         "ranks": [
           16
         ],
         "rank_timeline": [
           {
             "rank": 16,
-            "crawl_time": "03-38"
+            "crawl_time": "06-33"
           }
         ],
         "is_latest": true,
@@ -303,18 +344,18 @@
         "rank": 17,
         "url": "https://www.thepaper.cn/newsDetail_forward_34271529",
         "mobile_url": "https://m.thepaper.cn/newsDetail_forward_34271529",
-        "first_crawl_time": "03-38",
-        "last_crawl_time": "03-38",
+        "first_crawl_time": "06-33",
+        "last_crawl_time": "06-33",
         "crawl_count": 1,
-        "created_at": "2026-10-18 03:38:23",
-        "updated_at": "2026-10-18 03:38:23",
+        "created_at": "2026-10-18 06:33:12",
+        "updated_at": "2026-10-18 06:33:12",
         "ranks": [
           17
         ],
         "rank_timeline": [
           {
             "rank": 17,
-            "crawl_time": "03-38"
+            "crawl_time": "06-33"
           }
         ],
         "is_latest": true,
@@ -329,18 +370,18 @@
         "rank": 2,
         "url": "https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E8%AE%BE%E5%A4%87%E4%B8%AD%E6%AF%92%E6%94%BB%E5%87%BB%E6%A0%A1%E5%9B%AD%E7%BD%91%2C%E5%90%A7%E5%8F%8B%E6%B1%82%E5%8A%A9&topic_id=28367438",
         "mobile_url": "",
-        "first_crawl_time": "03-38",
-        "last_crawl_time": "03-38",
+        "first_crawl_time": "06-33",
+        "last_crawl_time": "06-33",
         "crawl_count": 1,
-        "created_at": "2026-10-18 03:38:23",
-        "updated_at": "2026-10-18 03:38:23",
+        "created_at": "2026-10-18 06:33:12",
+        "updated_at": "2026-10-18 06:33:12",
         "ranks": [
           2
         ],
         "rank_timeline": [
           {
             "rank": 2,
-            "crawl_time": "03-38"
+            "crawl_time": "06-33"
           }
         ],
         "is_latest": true,
@@ -355,18 +396,18 @@
         "rank": 4,
         "url": "https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=Ale%E5%9C%A8%E7%BA%BF%E6%B1%82%E8%81%8C%2C%E4%B8%8D%E6%94%B9%E8%84%BE%E6%B0%94%E8%B0%81%E6%95%A2%E8%A6%81&topic_id=28367485",
         "mobile_url": "",
-        "first_crawl_time": "03-38",
-        "last_crawl_time": "03-38",
+        "first_crawl_time": "06-33",
+        "last_crawl_time": "06-33",
         "crawl_count": 1,
-        "created_at": "2026-10-18 03:38:23",
-        "updated_at": "2026-10-18 03:38:23",
+        "created_at": "2026-10-18 06:33:12",
+        "updated_at": "2026-10-18 06:33:12",
         "ranks": [
           4
         ],
         "rank_timeline": [
           {
             "rank": 4,
-            "crawl_time": "03-38"
+            "crawl_time": "06-33"
           }
         ],
         "is_latest": true,
@@ -381,18 +422,18 @@
         "rank": 11,
         "url": "https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E6%97%A5%E6%9C%AC%E8%AF%AF%E6%8A%A59.9%E7%BA%A7%E5%9C%B0%E9%9C%87%2C%E6%B0%91%E4%BC%97%E7%82%B8%E9%94%85&topic_id=28367427",
         "mobile_url": "",
-        "first_crawl_time": "03-38",
-        "last_crawl_time": "03-38",
+        "first_crawl_time": "06-33",
+        "last_crawl_time": "06-33",
         "crawl_count": 1,
-        "created_at": "2026-10-18 03:38:23",
-        "updated_at": "2026-10-18 03:38:23",
+        "created_at": "2026-10-18 06:33:12",
+        "updated_at": "2026-10-18 06:33:12",
         "ranks": [
           11
         ],
         "rank_timeline": [
           {
             "rank": 11,
-            "crawl_time": "03-38"
+            "crawl_time": "06-33"
           }
         ],
         "is_latest": true,
@@ -407,18 +448,18 @@
         "rank": 17,
         "url": "https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E5%88%97%E8%BD%A6%E8%BD%A6%E6%AC%A1%E5%A4%A7%E6%94%B9%2C%E7%81%AB%E8%BD%A6%E8%BF%B7%E7%82%B8%E9%94%85&topic_id=28367359",
         "mobile_url": "",
-        "first_crawl_time": "03-38",
-        "last_crawl_time": "03-38",
+        "first_crawl_time": "06-33",
+        "last_crawl_time": "06-33",
         "crawl_count": 1,
-        "created_at": "2026-10-18 03:38:23",
-        "updated_at": "2026-10-18 03:38:23",
+        "created_at": "2026-10-18 06:33:12",
+        "updated_at": "2026-10-18 06:33:12",
         "ranks": [
           17
         ],
         "rank_timeline": [
           {
             "rank": 17,
-            "crawl_time": "03-38"
+            "crawl_time": "06-33"
           }
         ],
         "is_latest": true,
@@ -433,18 +474,18 @@
         "rank": 25,
         "url": "https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E6%82%A3%E8%80%85%E9%80%811.9%E5%85%83%E6%B1%BD%E6%B0%B4%E4%B8%BE%E6%8A%A5%E5%8C%BB%E7%94%9F%E6%94%B6%E7%A4%BC&topic_id=28367219",
         "mobile_url": "",
-        "first_crawl_time": "03-38",
-        "last_crawl_time": "03-38",
+        "first_crawl_time": "06-33",
+        "last_crawl_time": "06-33",
         "crawl_count": 1,
-        "created_at": "2026-10-18 03:38:23",
-        "updated_at": "2026-10-18 03:38:23",
+        "created_at": "2026-10-18 06:33:12",
+        "updated_at": "2026-10-18 06:33:12",
         "ranks": [
           25
         ],
         "rank_timeline": [
           {
             "rank": 25,
-            "crawl_time": "03-38"
+            "crawl_time": "06-33"
           }
         ],
         "is_latest": true,
@@ -452,56 +493,82 @@
         "item_id": "news:170"
       },
       {
-        "id": 8,
+        "id": 7,
         "title": "多少岁才算老人家",
         "platform_id": "toutiao",
         "platform_name": "今日头条",
-        "rank": 8,
+        "rank": 7,
         "url": "https://www.toutiao.com/trending/7697540222615339017/",
         "mobile_url": "",
-        "first_crawl_time": "03-38",
-        "last_crawl_time": "03-38",
+        "first_crawl_time": "06-33",
+        "last_crawl_time": "06-33",
         "crawl_count": 1,
-        "created_at": "2026-10-18 03:38:23",
-        "updated_at": "2026-10-18 03:38:23",
+        "created_at": "2026-10-18 06:33:12",
+        "updated_at": "2026-10-18 06:33:12",
+        "ranks": [
+          7
+        ],
+        "rank_timeline": [
+          {
+            "rank": 7,
+            "crawl_time": "06-33"
+          }
+        ],
+        "is_latest": true,
+        "matched_category": "养老生活",
+        "item_id": "news:7"
+      },
+      {
+        "id": 8,
+        "title": "英国为何拒绝对中国电动车加关税",
+        "platform_id": "toutiao",
+        "platform_name": "今日头条",
+        "rank": 8,
+        "url": "https://www.toutiao.com/trending/7697596237339430426/",
+        "mobile_url": "",
+        "first_crawl_time": "06-33",
+        "last_crawl_time": "06-33",
+        "crawl_count": 1,
+        "created_at": "2026-10-18 06:33:12",
+        "updated_at": "2026-10-18 06:33:12",
         "ranks": [
           8
         ],
         "rank_timeline": [
           {
             "rank": 8,
-            "crawl_time": "03-38"
-          }
-        ],
-        "is_latest": true,
-        "matched_category": "养老生活",
-        "item_id": "news:8"
-      },
-      {
-        "id": 10,
-        "title": "英国为何拒绝对中国电动车加关税",
-        "platform_id": "toutiao",
-        "platform_name": "今日头条",
-        "rank": 10,
-        "url": "https://www.toutiao.com/trending/7697596237339430426/",
-        "mobile_url": "",
-        "first_crawl_time": "03-38",
-        "last_crawl_time": "03-38",
-        "crawl_count": 1,
-        "created_at": "2026-10-18 03:38:23",
-        "updated_at": "2026-10-18 03:38:23",
-        "ranks": [
-          10
-        ],
-        "rank_timeline": [
-          {
-            "rank": 10,
-            "crawl_time": "03-38"
+            "crawl_time": "06-33"
           }
         ],
         "is_latest": true,
         "matched_category": "交通出行",
-        "item_id": "news:10"
+        "item_id": "news:8"
+      },
+      {
+        "id": 24,
+        "title": "男子为女友母亲养老送终获500万遗产",
+        "platform_id": "toutiao",
+        "platform_name": "今日头条",
+        "rank": 24,
+        "url": "https://www.toutiao.com/trending/7697448357975146559/",
+        "mobile_url": "",
+        "first_crawl_time": "06-33",
+        "last_crawl_time": "06-33",
+        "crawl_count": 1,
+        "created_at": "2026-10-18 06:33:12",
+        "updated_at": "2026-10-18 06:33:12",
+        "ranks": [
+          24
+        ],
+        "rank_timeline": [
+          {
+            "rank": 24,
+            "crawl_time": "06-33"
+          }
+        ],
+        "is_latest": true,
+        "matched_category": "人口家庭",
+        "item_id": "news:24"
       },
       {
         "id": 64,
@@ -511,18 +578,18 @@
         "rank": 4,
         "url": "https://wallstreetcn.com/articles/3783826",
         "mobile_url": "",
-        "first_crawl_time": "03-38",
-        "last_crawl_time": "03-38",
+        "first_crawl_time": "06-33",
+        "last_crawl_time": "06-33",
         "crawl_count": 1,
-        "created_at": "2026-10-18 03:38:23",
-        "updated_at": "2026-10-18 03:38:23",
+        "created_at": "2026-10-18 06:33:12",
+        "updated_at": "2026-10-18 06:33:12",
         "ranks": [
           4
         ],
         "rank_timeline": [
           {
             "rank": 4,
-            "crawl_time": "03-38"
+            "crawl_time": "06-33"
           }
         ],
         "is_latest": true,
@@ -530,82 +597,108 @@
         "item_id": "news:64"
       },
       {
-        "id": 191,
+        "id": 193,
         "title": "欠薪345万却砸钱送孩子韩国出道",
         "platform_id": "weibo",
         "platform_name": "微博",
-        "rank": 16,
+        "rank": 18,
         "url": "https://s.weibo.com/weibo?q=%23%E6%AC%A0%E8%96%AA345%E4%B8%87%E5%8D%B4%E7%A0%B8%E9%92%B1%E9%80%81%E5%AD%A9%E5%AD%90%E9%9F%A9%E5%9B%BD%E5%87%BA%E9%81%93%23",
-        "mobile_url": "https://s.weibo.com/weibo?q=%23%E6%AC%A0%E8%96%AA345%E4%B8%87%E5%8D%B4%E7%A0%B8%E9%92%B1%E9%80%81%E5%AD%A9%E5%AD%90%E9%9F%A9%E5%9B%BD%E5%87%BA%E9%81%93%23&t=31&band_rank=16&Refer=top",
-        "first_crawl_time": "03-38",
-        "last_crawl_time": "03-38",
+        "mobile_url": "https://s.weibo.com/weibo?q=%23%E6%AC%A0%E8%96%AA345%E4%B8%87%E5%8D%B4%E7%A0%B8%E9%92%B1%E9%80%81%E5%AD%A9%E5%AD%90%E9%9F%A9%E5%9B%BD%E5%87%BA%E9%81%93%23&t=31&band_rank=18&Refer=top",
+        "first_crawl_time": "06-33",
+        "last_crawl_time": "06-33",
         "crawl_count": 1,
-        "created_at": "2026-10-18 03:38:23",
-        "updated_at": "2026-10-18 03:38:23",
+        "created_at": "2026-10-18 06:33:12",
+        "updated_at": "2026-10-18 06:33:12",
         "ranks": [
-          16
+          18
         ],
         "rank_timeline": [
           {
-            "rank": 16,
-            "crawl_time": "03-38"
+            "rank": 18,
+            "crawl_time": "06-33"
           }
         ],
         "is_latest": true,
         "matched_category": "就业民生",
-        "item_id": "news:191"
+        "item_id": "news:193"
       },
       {
-        "id": 202,
+        "id": 198,
         "title": "夫妻闹离婚公公恼火儿媳闺蜜",
         "platform_id": "weibo",
         "platform_name": "微博",
-        "rank": 27,
+        "rank": 23,
         "url": "https://s.weibo.com/weibo?q=%23%E5%A4%AB%E5%A6%BB%E9%97%B9%E7%A6%BB%E5%A9%9A%E5%85%AC%E5%85%AC%E6%81%BC%E7%81%AB%E5%84%BF%E5%AA%B3%E9%97%BA%E8%9C%9C%23",
-        "mobile_url": "https://s.weibo.com/weibo?q=%23%E5%A4%AB%E5%A6%BB%E9%97%B9%E7%A6%BB%E5%A9%9A%E5%85%AC%E5%85%AC%E6%81%BC%E7%81%AB%E5%84%BF%E5%AA%B3%E9%97%BA%E8%9C%9C%23&t=31&band_rank=27&Refer=top",
-        "first_crawl_time": "03-38",
-        "last_crawl_time": "03-38",
+        "mobile_url": "https://s.weibo.com/weibo?q=%23%E5%A4%AB%E5%A6%BB%E9%97%B9%E7%A6%BB%E5%A9%9A%E5%85%AC%E5%85%AC%E6%81%BC%E7%81%AB%E5%84%BF%E5%AA%B3%E9%97%BA%E8%9C%9C%23&t=31&band_rank=23&Refer=top",
+        "first_crawl_time": "06-33",
+        "last_crawl_time": "06-33",
         "crawl_count": 1,
-        "created_at": "2026-10-18 03:38:23",
-        "updated_at": "2026-10-18 03:38:23",
+        "created_at": "2026-10-18 06:33:12",
+        "updated_at": "2026-10-18 06:33:12",
+        "ranks": [
+          23
+        ],
+        "rank_timeline": [
+          {
+            "rank": 23,
+            "crawl_time": "06-33"
+          }
+        ],
+        "is_latest": true,
+        "matched_category": "人口家庭",
+        "item_id": "news:198"
+      },
+      {
+        "id": 200,
+        "title": "6种癌症有明显家族遗传倾向",
+        "platform_id": "weibo",
+        "platform_name": "微博",
+        "rank": 25,
+        "url": "https://s.weibo.com/weibo?q=%236%E7%A7%8D%E7%99%8C%E7%97%87%E6%9C%89%E6%98%8E%E6%98%BE%E5%AE%B6%E6%97%8F%E9%81%97%E4%BC%A0%E5%80%BE%E5%90%91%23",
+        "mobile_url": "https://s.weibo.com/weibo?q=%236%E7%A7%8D%E7%99%8C%E7%97%87%E6%9C%89%E6%98%8E%E6%98%BE%E5%AE%B6%E6%97%8F%E9%81%97%E4%BC%A0%E5%80%BE%E5%90%91%23&t=31&band_rank=25&Refer=top",
+        "first_crawl_time": "06-33",
+        "last_crawl_time": "06-33",
+        "crawl_count": 1,
+        "created_at": "2026-10-18 06:33:12",
+        "updated_at": "2026-10-18 06:33:12",
+        "ranks": [
+          25
+        ],
+        "rank_timeline": [
+          {
+            "rank": 25,
+            "crawl_time": "06-33"
+          }
+        ],
+        "is_latest": true,
+        "matched_category": "常见疾病",
+        "item_id": "news:200"
+      },
+      {
+        "id": 202,
+        "title": "想减肥建议换一下吃饭顺序",
+        "platform_id": "weibo",
+        "platform_name": "微博",
+        "rank": 27,
+        "url": "https://s.weibo.com/weibo?q=%23%E6%83%B3%E5%87%8F%E8%82%A5%E5%BB%BA%E8%AE%AE%E6%8D%A2%E4%B8%80%E4%B8%8B%E5%90%83%E9%A5%AD%E9%A1%BA%E5%BA%8F%23",
+        "mobile_url": "https://s.weibo.com/weibo?q=%23%E6%83%B3%E5%87%8F%E8%82%A5%E5%BB%BA%E8%AE%AE%E6%8D%A2%E4%B8%80%E4%B8%8B%E5%90%83%E9%A5%AD%E9%A1%BA%E5%BA%8F%23&t=31&band_rank=27&Refer=top",
+        "first_crawl_time": "06-33",
+        "last_crawl_time": "06-33",
+        "crawl_count": 1,
+        "created_at": "2026-10-18 06:33:12",
+        "updated_at": "2026-10-18 06:33:12",
         "ranks": [
           27
         ],
         "rank_timeline": [
           {
             "rank": 27,
-            "crawl_time": "03-38"
+            "crawl_time": "06-33"
           }
         ],
         "is_latest": true,
-        "matched_category": "人口家庭",
+        "matched_category": "营养饮食",
         "item_id": "news:202"
-      },
-      {
-        "id": 238,
-        "title": "班主任休产假遭家长投诉质问「一定要生孩子吗」，教师称举报信数量激增，如何看待近几年兴起的校园投诉潮？",
-        "platform_id": "zhihu",
-        "platform_name": "知乎",
-        "rank": 3,
-        "url": "https://www.zhihu.com/question/2094730049790465149",
-        "mobile_url": "",
-        "first_crawl_time": "03-38",
-        "last_crawl_time": "03-38",
-        "crawl_count": 1,
-        "created_at": "2026-10-18 03:38:23",
-        "updated_at": "2026-10-18 03:38:23",
-        "ranks": [
-          3
-        ],
-        "rank_timeline": [
-          {
-            "rank": 3,
-            "crawl_time": "03-38"
-          }
-        ],
-        "is_latest": true,
-        "matched_category": "教育民生",
-        "item_id": "news:238"
       },
       {
         "id": 239,
@@ -615,18 +708,18 @@
         "rank": 4,
         "url": "https://www.zhihu.com/question/2094785686142558570",
         "mobile_url": "",
-        "first_crawl_time": "03-38",
-        "last_crawl_time": "03-38",
+        "first_crawl_time": "06-33",
+        "last_crawl_time": "06-33",
         "crawl_count": 1,
-        "created_at": "2026-10-18 03:38:23",
-        "updated_at": "2026-10-18 03:38:23",
+        "created_at": "2026-10-18 06:33:12",
+        "updated_at": "2026-10-18 06:33:12",
         "ranks": [
           4
         ],
         "rank_timeline": [
           {
             "rank": 4,
-            "crawl_time": "03-38"
+            "crawl_time": "06-33"
           }
         ],
         "is_latest": true,
@@ -634,82 +727,134 @@
         "item_id": "news:239"
       },
       {
-        "id": 248,
-        "title": "为什么现在的医院，办理住院就不让回家了？",
+        "id": 243,
+        "title": "班主任休产假遭家长投诉质问「一定要生孩子吗」，教师称举报信数量激增，如何看待近几年兴起的校园投诉潮？",
         "platform_id": "zhihu",
         "platform_name": "知乎",
-        "rank": 13,
-        "url": "https://www.zhihu.com/question/2091040583896848061",
+        "rank": 8,
+        "url": "https://www.zhihu.com/question/2094730049790465149",
         "mobile_url": "",
-        "first_crawl_time": "03-38",
-        "last_crawl_time": "03-38",
+        "first_crawl_time": "06-33",
+        "last_crawl_time": "06-33",
         "crawl_count": 1,
-        "created_at": "2026-10-18 03:38:23",
-        "updated_at": "2026-10-18 03:38:23",
+        "created_at": "2026-10-18 06:33:12",
+        "updated_at": "2026-10-18 06:33:12",
         "ranks": [
-          13
+          8
         ],
         "rank_timeline": [
           {
-            "rank": 13,
-            "crawl_time": "03-38"
-          }
-        ],
-        "is_latest": true,
-        "matched_category": "医疗健康",
-        "item_id": "news:248"
-      },
-      {
-        "id": 252,
-        "title": "一小男孩被曝衣衫不整跟随母亲游荡，官方称孩子母亲多次拒绝救助，具体是什么情况？",
-        "platform_id": "zhihu",
-        "platform_name": "知乎",
-        "rank": 17,
-        "url": "https://www.zhihu.com/question/2094122392523990193",
-        "mobile_url": "",
-        "first_crawl_time": "03-38",
-        "last_crawl_time": "03-38",
-        "crawl_count": 1,
-        "created_at": "2026-10-18 03:38:23",
-        "updated_at": "2026-10-18 03:38:23",
-        "ranks": [
-          17
-        ],
-        "rank_timeline": [
-          {
-            "rank": 17,
-            "crawl_time": "03-38"
-          }
-        ],
-        "is_latest": true,
-        "matched_category": "社会保障",
-        "item_id": "news:252"
-      },
-      {
-        "id": 253,
-        "title": "怎么评价高三学生陈妤颉在近期访谈中提到的「最好不出省不出市」的高考目标？",
-        "platform_id": "zhihu",
-        "platform_name": "知乎",
-        "rank": 18,
-        "url": "https://www.zhihu.com/question/2093673328301159605",
-        "mobile_url": "",
-        "first_crawl_time": "03-38",
-        "last_crawl_time": "03-38",
-        "crawl_count": 1,
-        "created_at": "2026-10-18 03:38:23",
-        "updated_at": "2026-10-18 03:38:23",
-        "ranks": [
-          18
-        ],
-        "rank_timeline": [
-          {
-            "rank": 18,
-            "crawl_time": "03-38"
+            "rank": 8,
+            "crawl_time": "06-33"
           }
         ],
         "is_latest": true,
         "matched_category": "教育民生",
-        "item_id": "news:253"
+        "item_id": "news:243"
+      },
+      {
+        "id": 245,
+        "title": "一小男孩被曝衣衫不整跟随母亲游荡，官方称孩子母亲多次拒绝救助，具体是什么情况？",
+        "platform_id": "zhihu",
+        "platform_name": "知乎",
+        "rank": 10,
+        "url": "https://www.zhihu.com/question/2094122392523990193",
+        "mobile_url": "",
+        "first_crawl_time": "06-33",
+        "last_crawl_time": "06-33",
+        "crawl_count": 1,
+        "created_at": "2026-10-18 06:33:12",
+        "updated_at": "2026-10-18 06:33:12",
+        "ranks": [
+          10
+        ],
+        "rank_timeline": [
+          {
+            "rank": 10,
+            "crawl_time": "06-33"
+          }
+        ],
+        "is_latest": true,
+        "matched_category": "社会保障",
+        "item_id": "news:245"
+      },
+      {
+        "id": 247,
+        "title": "怎么评价高三学生陈妤颉在近期访谈中提到的「最好不出省不出市」的高考目标？",
+        "platform_id": "zhihu",
+        "platform_name": "知乎",
+        "rank": 12,
+        "url": "https://www.zhihu.com/question/2093673328301159605",
+        "mobile_url": "",
+        "first_crawl_time": "06-33",
+        "last_crawl_time": "06-33",
+        "crawl_count": 1,
+        "created_at": "2026-10-18 06:33:12",
+        "updated_at": "2026-10-18 06:33:12",
+        "ranks": [
+          12
+        ],
+        "rank_timeline": [
+          {
+            "rank": 12,
+            "crawl_time": "06-33"
+          }
+        ],
+        "is_latest": true,
+        "matched_category": "教育民生",
+        "item_id": "news:247"
+      },
+      {
+        "id": 249,
+        "title": "为什么现在的医院，办理住院就不让回家了？",
+        "platform_id": "zhihu",
+        "platform_name": "知乎",
+        "rank": 14,
+        "url": "https://www.zhihu.com/question/2091040583896848061",
+        "mobile_url": "",
+        "first_crawl_time": "06-33",
+        "last_crawl_time": "06-33",
+        "crawl_count": 1,
+        "created_at": "2026-10-18 06:33:12",
+        "updated_at": "2026-10-18 06:33:12",
+        "ranks": [
+          14
+        ],
+        "rank_timeline": [
+          {
+            "rank": 14,
+            "crawl_time": "06-33"
+          }
+        ],
+        "is_latest": true,
+        "matched_category": "医疗健康",
+        "item_id": "news:249"
+      },
+      {
+        "id": 251,
+        "title": "中建七局拖欠 118 名农民工合计 320 万工资，为何这些大企业也会拖欠工资？相关负责人可能会面临哪些处罚？",
+        "platform_id": "zhihu",
+        "platform_name": "知乎",
+        "rank": 16,
+        "url": "https://www.zhihu.com/question/2094335476488300413",
+        "mobile_url": "",
+        "first_crawl_time": "06-33",
+        "last_crawl_time": "06-33",
+        "crawl_count": 1,
+        "created_at": "2026-10-18 06:33:12",
+        "updated_at": "2026-10-18 06:33:12",
+        "ranks": [
+          16
+        ],
+        "rank_timeline": [
+          {
+            "rank": 16,
+            "crawl_time": "06-33"
+          }
+        ],
+        "is_latest": true,
+        "matched_category": "就业民生",
+        "item_id": "news:251"
       }
     ],
     "platforms": [
@@ -717,75 +862,76 @@
         "id": "baidu",
         "name": "百度热搜",
         "is_active": 1,
-        "updated_at": "2026-10-18 03:38:23"
+        "updated_at": "2026-10-18 06:33:12"
       },
       {
         "id": "bilibili-hot-search",
         "name": "bilibili 热搜",
         "is_active": 1,
-        "updated_at": "2026-10-18 03:38:23"
+        "updated_at": "2026-10-18 06:33:12"
       },
       {
         "id": "cls-hot",
         "name": "财联社热门",
         "is_active": 1,
-        "updated_at": "2026-10-18 03:38:23"
+        "updated_at": "2026-10-18 06:33:12"
       },
       {
         "id": "douyin",
         "name": "抖音",
         "is_active": 1,
-        "updated_at": "2026-10-18 03:38:23"
+        "updated_at": "2026-10-18 06:33:12"
       },
       {
         "id": "ifeng",
         "name": "凤凰网",
         "is_active": 1,
-        "updated_at": "2026-10-18 03:38:23"
+        "updated_at": "2026-10-18 06:33:12"
       },
       {
         "id": "thepaper",
         "name": "澎湃新闻",
         "is_active": 1,
-        "updated_at": "2026-10-18 03:38:23"
+        "updated_at": "2026-10-18 06:33:12"
       },
       {
         "id": "tieba",
         "name": "贴吧",
         "is_active": 1,
-        "updated_at": "2026-10-18 03:38:23"
+        "updated_at": "2026-10-18 06:33:12"
       },
       {
         "id": "toutiao",
         "name": "今日头条",
         "is_active": 1,
-        "updated_at": "2026-10-18 03:38:23"
+        "updated_at": "2026-10-18 06:33:12"
       },
       {
         "id": "wallstreetcn-hot",
         "name": "华尔街见闻",
         "is_active": 1,
-        "updated_at": "2026-10-18 03:38:23"
+        "updated_at": "2026-10-18 06:33:12"
       },
       {
         "id": "weibo",
         "name": "微博",
         "is_active": 1,
-        "updated_at": "2026-10-18 03:38:23"
+        "updated_at": "2026-10-18 06:33:12"
       },
       {
         "id": "zhihu",
         "name": "知乎",
         "is_active": 1,
-        "updated_at": "2026-10-18 03:38:23"
+        "updated_at": "2026-10-18 06:33:12"
       }
     ],
     "latest_item_ids": [
       "news:42",
-      "news:48",
+      "news:43",
+      "news:106",
       "news:121",
       "news:208",
-      "news:215",
+      "news:212",
       "news:74",
       "news:86",
       "news:87",
@@ -794,25 +940,35 @@
       "news:156",
       "news:162",
       "news:170",
+      "news:7",
       "news:8",
-      "news:10",
+      "news:24",
       "news:64",
-      "news:191",
+      "news:193",
+      "news:198",
+      "news:200",
       "news:202",
-      "news:238",
       "news:239",
-      "news:248",
-      "news:252",
-      "news:253"
+      "news:243",
+      "news:245",
+      "news:247",
+      "news:249",
+      "news:251"
     ],
     "categories": {
       "睡眠心理": [
         "news:42"
       ],
       "就业民生": [
-        "news:48",
+        "news:43",
         "news:149",
-        "news:191"
+        "news:193",
+        "news:251"
+      ],
+      "人口家庭": [
+        "news:106",
+        "news:24",
+        "news:198"
       ],
       "物价消费": [
         "news:121",
@@ -822,36 +978,39 @@
         "news:208"
       ],
       "安全灾害": [
-        "news:215",
+        "news:212",
         "news:87",
         "news:156"
       ],
       "交通出行": [
         "news:74",
         "news:162",
-        "news:10"
+        "news:8"
       ],
       "养老生活": [
         "news:86",
-        "news:8"
+        "news:7"
       ],
       "教育民生": [
         "news:147",
-        "news:238",
-        "news:253"
+        "news:243",
+        "news:247"
       ],
       "消费维权": [
         "news:170"
       ],
-      "人口家庭": [
+      "常见疾病": [
+        "news:200"
+      ],
+      "营养饮食": [
         "news:202"
       ],
       "社会保障": [
         "news:239",
-        "news:252"
+        "news:245"
       ],
       "医疗健康": [
-        "news:248"
+        "news:249"
       ]
     },
     "latest_categories": {
@@ -859,9 +1018,15 @@
         "news:42"
       ],
       "就业民生": [
-        "news:48",
+        "news:43",
         "news:149",
-        "news:191"
+        "news:193",
+        "news:251"
+      ],
+      "人口家庭": [
+        "news:106",
+        "news:24",
+        "news:198"
       ],
       "物价消费": [
         "news:121",
@@ -871,36 +1036,39 @@
         "news:208"
       ],
       "安全灾害": [
-        "news:215",
+        "news:212",
         "news:87",
         "news:156"
       ],
       "交通出行": [
         "news:74",
         "news:162",
-        "news:10"
+        "news:8"
       ],
       "养老生活": [
         "news:86",
-        "news:8"
+        "news:7"
       ],
       "教育民生": [
         "news:147",
-        "news:238",
-        "news:253"
+        "news:243",
+        "news:247"
       ],
       "消费维权": [
         "news:170"
       ],
-      "人口家庭": [
+      "常见疾病": [
+        "news:200"
+      ],
+      "营养饮食": [
         "news:202"
       ],
       "社会保障": [
         "news:239",
-        "news:252"
+        "news:245"
       ],
       "医疗健康": [
-        "news:248"
+        "news:249"
       ]
     },
     "raw_count": 255,
@@ -908,7 +1076,7 @@
   },
   "rss": {
     "date": "2026-10-18",
-    "latest_crawl_time": "03:38",
+    "latest_crawl_time": "06:33",
     "count": 0,
     "latest_count": 0,
     "items": [],
@@ -921,7 +1089,7 @@
         "last_fetch_time": null,
         "last_fetch_status": null,
         "item_count": 0,
-        "updated_at": "2026-10-18 03:38:25"
+        "updated_at": "2026-10-18 06:33:13"
       },
       {
         "id": "yahoo-finance",
@@ -931,7 +1099,7 @@
         "last_fetch_time": null,
         "last_fetch_status": null,
         "item_count": 0,
-        "updated_at": "2026-10-18 03:38:25"
+        "updated_at": "2026-10-18 06:33:13"
       }
     ],
     "latest_item_ids": [],
