@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-04T07:50:34.928774+08:00",
+  "date": "2026-12-04",
+  "crawl_time": "07-50",
+  "counts": {
+    "total": 14,
+    "news": 14,
+    "rss": 0
+  },
+  "items": [
+    {
+      "id": "news:31",
+      "t": "“五险一金”升级为“六险一金”",
+      "cat": "社会保障",
+      "src": "百度热搜",
+      "rank": 1,
+      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E4%BA%94%E9%99%A9%E4%B8%80%E9%87%91%E2%80%9D%E5%8D%87%E7%BA%A7%E4%B8%BA%E2%80%9C%E5%85%AD%E9%99%A9%E4%B8%80%E9%87%91%E2%80%9D",
+      "time": "07-50",
+      "latest": true,
+      "type": "news"
+    },
+    {
+      "id": "news:58",
+      "t": "成都：已全域取消“积分落户”",
+      "cat": "人口家庭",
+      "src": "百度热搜",
+      "rank": 28,
+      "url": "https://www.baidu.com/s?wd=%E6%88%90%E9%83%BD%EF%BC%9A%E5%B7%B2%E5%85%A8%E5%9F%9F%E5%8F%96%E6%B6%88%E2%80%9C%E7%A7%AF%E5%88%86%E8%90%BD%E6%88%B7%E2%80%9D",
+      "time": "07-50",
+      "latest": true,
+      "type": "news"
+    },
+    {
+      "id": "news:119",
+      "t": "地铁2039实机演示",
+      "cat": "交通出行",
+      "src": "bilibili 热搜",
+      "rank": 29,
+      "url": "https://search.bilibili.com/all?keyword=%E5%9C%B0%E9%93%812039%E5%AE%9E%E6%9C%BA%E6%BC%94%E7%A4%BA",
+      "time": "07-50",
+      "latest": true,
+      "type": "news"
+    },
+    {
+      "id": "news:224",
+      "t": "鹅毛大雪在阿勒泰具象化了",
+      "cat": "四季养生",
+      "src": "抖音",
+      "rank": 19,
+      "url": "https://www.douyin.com/hot/2777446",
+      "time": "07-50",
+      "latest": true,
+      "type": "news"
+    },
+    {
+      "id": "news:75",
+      "t": "女子称妇科手术后体内发现一只手套：院方质疑女子自行塞入，云南卫健部门已介入处理",
+      "cat": "医疗健康",
+      "src": "澎湃新闻",
+      "rank": 5,
+      "url": "https://m.thepaper.cn/newsDetail_forward_34609402",
+      "time": "07-50",
+      "latest": true,
+      "type": "news"
+    },
+    {
+      "id": "news:76",
+      "t": "湖南益阳一女子未戴头盔骑电动车闯红灯被撞，交警认定其负全责",
+      "cat": "交通出行",
+      "src": "澎湃新闻",
+      "rank": 6,
+      "url": "https://m.thepaper.cn/newsDetail_forward_34613581",
+      "time": "07-50",
+      "latest": true,
+      "type": "news"
+    },
+    {
+      "id": "news:85",
+      "t": "中国疾控中心：流感病毒检测阳性率继续上升",
+      "cat": "医疗健康",
+      "src": "澎湃新闻",
+      "rank": 15,
+      "url": "https://m.thepaper.cn/newsDetail_forward_34619261",
+      "time": "07-50",
+      "latest": true,
+      "type": "news"
+    },
+    {
+      "id": "news:153",
+      "t": "魔爪骑士被投诉侵权转投红牛",
+      "cat": "消费维权",
+      "src": "贴吧",
+      "rank": 8,
+      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E9%AD%94%E7%88%AA%E9%AA%91%E5%A3%AB%E8%A2%AB%E6%8A%95%E8%AF%89%E4%BE%B5%E6%9D%83%E8%BD%AC%E6%8A%95%E7%BA%A2%E7%89%9B&topic_id=28371117",
+      "time": "07-50",
+      "latest": true,
+      "type": "news"
+    },
+    {
+      "id": "news:6",
+      "t": "村民救助天鹅其中一只与家鹅生下蛋",
+      "cat": "社会保障",
+      "src": "今日头条",
+      "rank": 6,
+      "url": "https://www.toutiao.com/trending/7715084367714976307/",
+      "time": "07-50",
+      "latest": true,
+      "type": "news"
+    },
+    {
+      "id": "news:16",
+      "t": "女子称妇科手术后体内发现一只手套",
+      "cat": "医疗健康",
+      "src": "今日头条",
+      "rank": 16,
+      "url": "https://www.toutiao.com/trending/7714969058798026793/",
+      "time": "07-50",
+      "latest": true,
+      "type": "news"
+    },
+    {
+      "id": "news:30",
+      "t": "国际油价显著下跌",
+      "cat": "物价消费",
+      "src": "今日头条",
+      "rank": 30,
+      "url": "https://www.toutiao.com/trending/7715176367743271474/",
+      "time": "07-50",
+      "latest": true,
+      "type": "news"
+    },
+    {
+      "id": "news:179",
+      "t": "我国癌症从感染型向生活型转变",
+      "cat": "常见疾病",
+      "src": "微博",
+      "rank": 4,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E7%99%8C%E7%97%87%E4%BB%8E%E6%84%9F%E6%9F%93%E5%9E%8B%E5%90%91%E7%94%9F%E6%B4%BB%E5%9E%8B%E8%BD%AC%E5%8F%98%23&t=31&band_rank=4&Refer=top",
+      "time": "07-50",
+      "latest": true,
+      "type": "news"
+    },
+    {
+      "id": "news:182",
+      "t": "后会友期 变质",
+      "cat": "食品安全",
+      "src": "微博",
+      "rank": 7,
+      "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%20%E5%8F%98%E8%B4%A8&t=31&band_rank=7&Refer=top",
+      "time": "07-50",
+      "latest": true,
+      "type": "news"
+    },
+    {
+      "id": "news:201",
+      "t": "女童被60岁男子多次猥亵确诊抑郁",
+      "cat": "睡眠心理",
+      "src": "微博",
+      "rank": 26,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E7%AB%A5%E8%A2%AB60%E5%B2%81%E7%94%B7%E5%AD%90%E5%A4%9A%E6%AC%A1%E7%8C%A5%E4%BA%B5%E7%A1%AE%E8%AF%8A%E6%8A%91%E9%83%81%23&t=31&band_rank=26&Refer=top",
+      "time": "07-50",
+      "latest": true,
+      "type": "news"
+    }
+  ]
+}
